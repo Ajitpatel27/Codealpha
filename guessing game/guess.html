@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guessing Game</title>
+    <link rel="stylesheet" href="guess.css" />
+  </head>
+  <body>
+    <main class="game-container">
+      <div class="game-badge">🎯 Number Challenge</div>
+      <h1>Guess the Secret Number</h1>
+      <p class="instructions">
+        I picked a secret number between 1 and 100. You have 7 chances to crack it.
+      </p>
+
+      <div class="input-group">
+        <label for="guessInput">Enter your guess</label>
+        <input id="guessInput" type="number" min="1" max="100" placeholder="e.g. 42" />
+        <button id="submitBtn" type="button">Check Guess</button>
+      </div>
+
+      <button id="resetBtn" class="secondary" type="button">🔄 Start New Game</button>
+
+      <div id="message" class="message" aria-live="polite">Take your first guess!</div>
+      <div id="result" class="result-box" aria-live="polite">
+        <strong>Result:</strong> <span id="resultText">Waiting for your first guess...</span>
+      </div>
+
+      <div class="stats">
+        <p>Attempts: <span id="attempts">0</span></p>
+        <p>Range: <span id="range">1 - 100</span></p>
+      </div>
+    </main>
+
+    <script src="guessinggame.js"></script>
+  </body>
+</html>

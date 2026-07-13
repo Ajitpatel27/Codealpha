@@ -1,0 +1,19 @@
+#taskList li {
+  margin: 5px 0;
+  padding: 5px;
+  list-style: none;
+  background: #f9f9f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+button {
+  margin-left: 10px;
+  cursor: pointer;
+}
